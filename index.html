@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Todo App</title>
+  </head>
+  <body>
+    <header>
+      <h1>My Awesome Todo App</h1>
+      <div id="project-header"></div>
+    </header>
+
+    <main class="app-layout">
+      <aside class="sidebar">
+        <h2>Projects</h2>
+        <button id="new-project-btn">+ Add New Project</button>
+        <ul id="project-list"></ul>
+      </aside>
+
+      <section class="todo-view">
+        <h2>Current Todos</h2>
+
+        <form id="new-todo-form">
+          <input
+            type="text"
+            id="todo-title-input"
+            placeholder="Title"
+            required
+          />
+          <input
+            type="text"
+            id="todo-desc-input"
+            placeholder="Description (Optional)"
+          />
+          <input type="date" id="todo-due-input" required />
+          <select id="todo-priority-select">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+          </select>
+          <button type="submit">Add Todo</button>
+        </form>
+
+        <div id="todo-list"></div>
+      </section>
+
+      <div id="todo-details" class="detail-panel">
+        <h3>Todo Details</h3>
+        <p>Click 'Details' on a todo to see/edit.</p>
+      </div>
+    </main>
+
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
